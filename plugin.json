@@ -1,0 +1,46 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rajibs-bangla-api",
+  "version": "0.1.0",
+  "description": "Bangla AI tools from Rajib's Bangla API: Bangla and English translation, Banglish and Bangla transliteration, smart multi-model chat, and Bangla text-to-speech. Uses your rb_ API key; each call is billed in paisa from a prepaid BDT wallet.",
+  "author": {
+    "name": "Rajibs",
+    "email": "support@rajibsai.com",
+    "url": "https://rajibsai.com"
+  },
+  "homepage": "https://bangla.rajibsai.com",
+  "repository": "https://github.com/kickenad/rajibs-bangla-api-plugin",
+  "license": "MIT",
+  "keywords": [
+    "bangla",
+    "bengali",
+    "translation",
+    "transliteration",
+    "tts",
+    "chat",
+    "mcp"
+  ],
+  "extensions": {
+    "com.cursor.plugin": {
+      "variables": {
+        "type": "object",
+        "properties": {
+          "BANGLA_API_KEY": {
+            "type": "string",
+            "title": "Bangla API key",
+            "description": "Secret. Your rb_ API key from the Bangla API dashboard (API keys tab). Calls are billed from your BDT wallet."
+          },
+          "BANGLA_API_BASE_URL": {
+            "type": "string",
+            "title": "Bangla API base URL",
+            "description": "Optional. API origin, https only (http allowed for localhost). Defaults to https://bangla.rajibsai.com.",
+            "default": "https://bangla.rajibsai.com"
+          }
+        },
+        "required": [
+          "BANGLA_API_KEY"
+        ]
+      }
+    }
+  }
+}

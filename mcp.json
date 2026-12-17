@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "bangla-api": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "server.mjs"
+      ],
+      "env": {
+        "BANGLA_API_KEY": "${BANGLA_API_KEY}",
+        "BANGLA_API_BASE_URL": "${BANGLA_API_BASE_URL}"
+      }
+    }
+  }
+}
