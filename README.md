@@ -4,7 +4,7 @@
 
 Bangla and English translation, Banglish and Bangla transliteration, smart multi-model chat, Bangla text-to-speech, and Bangladesh law search, from one `rb_` API key. The plugin connects to the hosted MCP server at `https://bangla.rajibsai.com/mcp`; nothing runs locally. Each tool call is billed in integer paisa (1 BDT = 100 paisa) from a prepaid BDT wallet.
 
-Homepage: https://bangla.rajibsai.com · Support: rajib@rajibsai.com
+Homepage: https://bangla.rajibsai.com · Support: Rajib@rajibsai.com
 
 ## Setup
 
@@ -31,7 +31,6 @@ Prices from the public OpenAPI spec: transliterate 5 paisa, translate 10 paisa, 
 
 ```
 .cursor-plugin/plugin.json   plugin manifest; declares the BANGLA_API_KEY variable
-plugin.json                  Agent Plugins (open standard) manifest, kept for compatibility
 mcp.json                     hosted MCP server: https://bangla.rajibsai.com/mcp
 skills/bangla-api/SKILL.md   when to use the tools
 assets/logo.png              512x512 logo (assets/logo-256.png is the 256x256 version)

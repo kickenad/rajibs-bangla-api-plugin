@@ -4,7 +4,7 @@
   "description": "Bangla AI tools from Rajib's Bangla API: Bangla and English translation, Banglish and Bangla transliteration, smart multi-model chat, Bangla text-to-speech, and Bangladesh law search, served by the hosted MCP server at https://bangla.rajibsai.com/mcp. Uses your rb_ API key; each call is billed in paisa from a prepaid BDT wallet.",
   "author": {
     "name": "Rajibs",
-    "email": "support@rajibsai.com"
+    "email": "Rajib@rajibsai.com"
   },
   "homepage": "https://bangla.rajibsai.com",
   "repository": "https://github.com/kickenad/rajibs-bangla-api-plugin",
@@ -32,5 +32,7 @@
     "required": [
       "BANGLA_API_KEY"
     ]
-  }
+  },
+  "displayName": "Rajib's Bangla API",
+  "publisher": "Rajibs"
 }
